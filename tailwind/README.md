@@ -33,6 +33,7 @@ npm i @srcery-colors/srcery-palette
   --color-srcery-teal: var(--srcery-palette-teal);
   --color-srcery-red: var(--srcery-palette-red);
   --color-srcery-red-bright: var(--srcery-palette-bright-red);
+  --color-srcery-red-dim: var(--srcery-palette-dim-red);
   --color-srcery-red-dark: var(--srcery-palette-dark-red);
   --color-srcery-orange: var(--srcery-palette-orange);
   --color-srcery-orange-bright: var(--srcery-palette-bright-orange);

@@ -36,6 +36,7 @@ module.exports = {
           red: {
             bright: 'rgb(247, 83, 65)',
             DEFAULT: 'rgb(239, 47, 39)',
+            dim: 'rgb(175, 0, 0)',
             dark: 'rgb(79, 35, 33)',
           },
           orange: {

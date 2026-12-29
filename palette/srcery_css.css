@@ -69,6 +69,9 @@ srcery.dark_yellow {
 srcery.dim_green {
   color: rgb(46, 92, 46);
 }
+srcery.dim_red {
+  color: rgb(175, 0, 0);
+}
 srcery.teal {
   color: rgb(0, 128, 128);
 }

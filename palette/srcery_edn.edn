@@ -113,6 +113,11 @@
                   :hsl  [119, 33, 27]
                   :name nil
                   :code 28}
+ :dim-red        {:hex  "#AF0000"
+                  :rgb  [175, 0, 0]
+                  :hsl  [0, 100, 34]
+                  :name nil
+                  :code 124}
  :teal           {:hex  "#008080"
                   :rgb  [0, 128, 128]
                   :hsl  [180, 100, 25]

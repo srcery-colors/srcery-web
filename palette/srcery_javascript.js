@@ -27,6 +27,7 @@ let colors = {
   dark_blue: "#1E5181",
   dark_yellow: "#433519",
   dim_green: "#2E5C2E",
+  dim_red: "#AF0000",
   teal: "#008080",
   hard_black: "#0E0D0C",
   xgray1: "#1C1B19",
